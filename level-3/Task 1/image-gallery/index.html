@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cognifyz Internship Level 3 Task 1 - Interactive Image Gallery with Modal Viewer">
+    <meta name="keywords" content="Cognifyz, Internship, Web Development, Image Gallery, Modal">
+    <meta name="author" content="Pratik Kumar">
+    <title>Interactive Image Gallery | Cognifyz Internship</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <h1>Interactive Image Gallery</h1>
+        <p>Level 3 • Task 1 — Click on any image to enlarge it in a lightbox</p>
+    </header>
+
+    <!-- Filter Buttons -->
+    <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="workspace">Workspace</button>
+        <button class="filter-btn" data-filter="team">Team</button>
+        <button class="filter-btn" data-filter="office">Office</button>
+    </div>
+
+    <!-- Gallery Grid -->
+    <main class="gallery-container">
+        <div class="gallery-grid" id="gallery-grid">
+            <div class="gallery-item" tabindex="0" data-category="workspace">
+                <img src="../../assets/images/1.png" alt="Modern tech workspace with blue lighting" loading="lazy">
+                <div class="gallery-overlay"><span>View</span></div>
+            </div>
+            <div class="gallery-item" tabindex="0" data-category="team">
+                <img src="../../assets/images/2.png" alt="Diverse team collaborating around a table" loading="lazy">
+                <div class="gallery-overlay"><span>View</span></div>
+            </div>
+            <div class="gallery-item" tabindex="0" data-category="office">
+                <img src="../../assets/images/3.png" alt="Modern office building exterior" loading="lazy">
+                <div class="gallery-overlay"><span>View</span></div>
+            </div>
+            <div class="gallery-item" tabindex="0" data-category="workspace">
+                <img src="../../assets/images/4.png" alt="Hands typing on a mechanical keyboard with RGB lighting" loading="lazy">
+                <div class="gallery-overlay"><span>View</span></div>
+            </div>
+            <div class="gallery-item" tabindex="0" data-category="team">
+                <img src="../../assets/images/5.png" alt="Young professionals collaborating around a whiteboard" loading="lazy">
+                <div class="gallery-overlay"><span>View</span></div>
+            </div>
+            <div class="gallery-item" tabindex="0" data-category="office">
+                <img src="../../assets/images/6.png" alt="Professional giving a tech presentation in a conference room" loading="lazy">
+                <div class="gallery-overlay"><span>View</span></div>
+            </div>
+            <div class="gallery-item" tabindex="0" data-category="workspace">
+                <img src="../../assets/images/1.png" alt="Developer workspace with multiple monitors" loading="lazy">
+                <div class="gallery-overlay"><span>View</span></div>
+            </div>
+            <div class="gallery-item" tabindex="0" data-category="team">
+                <img src="../../assets/images/5.png" alt="Team brainstorming session" loading="lazy">
+                <div class="gallery-overlay"><span>View</span></div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-label="Image viewer">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Close image viewer">&times;</button>
+        <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous image">&#10094;</button>
+        <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next image">&#10095;</button>
+        <img class="lightbox-img" id="lightbox-img" alt="Enlarged view">
+        <div class="lightbox-caption" id="lightbox-caption"></div>
+        <div class="lightbox-counter" id="lightbox-counter"></div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Cognifyz Technologies. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
