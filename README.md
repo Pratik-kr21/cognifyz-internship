@@ -27,7 +27,7 @@ cognifyz-web-development/
 │   └── assets/
 │       └── images/              ← Shared image assets
 │
-├── PRD.MD
+|
 └── README.md
 ```
 
