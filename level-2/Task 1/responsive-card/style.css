@@ -1,0 +1,48 @@
+/* Custom styles layered on top of Bulma */
+body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Card hover animation */
+.card-hover {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.card-hover:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.card-hover .card-image img {
+    transition: transform 0.5s ease;
+    object-fit: cover;
+}
+
+.card-hover:hover .card-image img {
+    transform: scale(1.05);
+}
+
+.card-footer-item {
+    color: #2563EB;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.card-footer-item:hover {
+    background-color: #2563EB;
+    color: white;
+}
+
+.tags {
+    margin-top: 1rem;
+}
+
+/* Hero override for Cognifyz brand color */
+.hero.is-primary {
+    background: linear-gradient(135deg, #7C3AED 0%, #2563EB 100%);
+}
+
+.footer {
+    padding: 2rem 1.5rem;
+}
