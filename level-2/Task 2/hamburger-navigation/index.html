@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cognifyz Internship Level 2 Task 2 - Mobile-Friendly Hamburger Navigation Menu">
+    <meta name="keywords" content="Cognifyz, Internship, Web Development, Hamburger Menu, Mobile Navigation">
+    <meta name="author" content="Pratik Kumar">
+    <title>Hamburger Navigation | Cognifyz Internship</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-brand">
+            <a href="#" aria-label="Cognifyz home">Cognifyz</a>
+        </div>
+
+        <button class="hamburger" id="hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+
+        <ul class="nav-menu" id="nav-menu" role="menubar">
+            <li role="none"><a href="#home" class="nav-link" role="menuitem">Home</a></li>
+            <li role="none"><a href="#benefits" class="nav-link" role="menuitem">Benefits</a></li>
+            <li role="none"><a href="#gallery" class="nav-link" role="menuitem">Gallery</a></li>
+            <li role="none"><a href="#qualifications" class="nav-link" role="menuitem">Qualifications</a></li>
+            <li role="none"><a href="#contact" class="nav-link" role="menuitem">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Page Content -->
+    <main class="content">
+        <section id="home" class="hero-section">
+            <h1>Mobile Navigation Demo</h1>
+            <p>Resize the browser window below <strong>768px</strong> to see the hamburger menu. Click the ☰ icon to toggle the navigation. The bars animate into an <strong>X</strong> when the menu is open.</p>
+        </section>
+
+        <section class="features-section">
+            <div class="feature-card">
+                <h3>☰ Hamburger Icon</h3>
+                <p>Three animated bars collapse into an X on toggle.</p>
+            </div>
+            <div class="feature-card">
+                <h3>📱 Mobile First</h3>
+                <p>Menu is hidden by default on small screens.</p>
+            </div>
+            <div class="feature-card">
+                <h3>♿ Accessible</h3>
+                <p>Full ARIA attributes and keyboard navigation.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Cognifyz Technologies. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
